@@ -2,6 +2,20 @@
 
 A desktop application built with Python and PySide6 that packs multiple PBR materials into **one atlas per channel** (Base Color, Normal, Roughness, Metallic), ensuring that **each material occupies exactly the same coordinates and dimensions across all atlases**.
 
+## Screenshots
+
+### Main Window
+
+![PBR Atlas main window](assets/screenshots/main-window.png)
+
+### Atlas Settings
+
+![Atlas configuration](assets/screenshots/atlas-settings.png)
+
+### Exported Atlas
+
+![Exported PBR texture atlas](assets/screenshots/exported-atlas.png)
+
 ## Installation and Running on Windows
 
 Requirements: Python 3.10–3.13 (make sure to select "Add Python to PATH" when installing).
