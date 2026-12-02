@@ -16,6 +16,17 @@ A desktop application built with Python and PySide6 that packs multiple PBR mate
 
 ![Exported PBR texture atlas](assets/screenshots/exported-atlas.png)
 
+## Download
+
+Pre-built Windows releases are available on the [GitHub Releases page](https://github.com/Grabthesky/PBR-Texture-Atlas-Generator/releases).
+
+For Windows, you can choose between:
+
+- **Windows Installer (`.exe`):** Standard installation with a setup wizard.
+- **Portable Version (`.zip`):** No installation required. Extract the archive and run `PBRAtlasGenerator.exe`.
+
+Both versions include everything needed to run the application. Python does not need to be installed.
+
 ## Installation and Running on Windows
 
 Requirements: Python 3.10–3.13 (make sure to select "Add Python to PATH" when installing).
